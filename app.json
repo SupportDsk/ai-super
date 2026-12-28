@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "AI Super",
+    "slug": "ai-super",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#080B14",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.supportdsk.aisuper"
+    },
+    "android": {
+      "package": "com.supportdsk.aisuper",
+      "adaptiveIcon": {
+        "backgroundColor": "#080B14"
+      }
+    }
+  }
+}
